@@ -1,0 +1,17 @@
+C:\Users\Trường Nam\source\repos\ECommerceDDD\ECommerce.Infrastructure\bin\Debug\net8.0\ECommerce.Infrastructure.deps.json
+C:\Users\Trường Nam\source\repos\ECommerceDDD\ECommerce.Infrastructure\bin\Debug\net8.0\ECommerce.Infrastructure.runtimeconfig.json
+C:\Users\Trường Nam\source\repos\ECommerceDDD\ECommerce.Infrastructure\bin\Debug\net8.0\ECommerce.Infrastructure.dll
+C:\Users\Trường Nam\source\repos\ECommerceDDD\ECommerce.Infrastructure\bin\Debug\net8.0\ECommerce.Infrastructure.pdb
+C:\Users\Trường Nam\source\repos\ECommerceDDD\ECommerce.Infrastructure\bin\Debug\net8.0\ECommerce.Domain.dll
+C:\Users\Trường Nam\source\repos\ECommerceDDD\ECommerce.Infrastructure\bin\Debug\net8.0\ECommerce.Domain.pdb
+C:\Users\Trường Nam\source\repos\ECommerceDDD\ECommerce.Infrastructure\obj\Debug\net8.0\ECommerce.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\Trường Nam\source\repos\ECommerceDDD\ECommerce.Infrastructure\obj\Debug\net8.0\ECommerce.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Trường Nam\source\repos\ECommerceDDD\ECommerce.Infrastructure\obj\Debug\net8.0\ECommerce.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\Trường Nam\source\repos\ECommerceDDD\ECommerce.Infrastructure\obj\Debug\net8.0\ECommerce.Infrastructure.AssemblyInfo.cs
+C:\Users\Trường Nam\source\repos\ECommerceDDD\ECommerce.Infrastructure\obj\Debug\net8.0\ECommerce.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\Trường Nam\source\repos\ECommerceDDD\ECommerce.Infrastructure\obj\Debug\net8.0\ECommerc.B0B31267.Up2Date
+C:\Users\Trường Nam\source\repos\ECommerceDDD\ECommerce.Infrastructure\obj\Debug\net8.0\ECommerce.Infrastructure.dll
+C:\Users\Trường Nam\source\repos\ECommerceDDD\ECommerce.Infrastructure\obj\Debug\net8.0\refint\ECommerce.Infrastructure.dll
+C:\Users\Trường Nam\source\repos\ECommerceDDD\ECommerce.Infrastructure\obj\Debug\net8.0\ECommerce.Infrastructure.pdb
+C:\Users\Trường Nam\source\repos\ECommerceDDD\ECommerce.Infrastructure\obj\Debug\net8.0\ECommerce.Infrastructure.genruntimeconfig.cache
+C:\Users\Trường Nam\source\repos\ECommerceDDD\ECommerce.Infrastructure\obj\Debug\net8.0\ref\ECommerce.Infrastructure.dll
